@@ -53,7 +53,7 @@ def build(folder):
                               "projects": "projects"}.items():
             write_page(folder, f"{lang}/{route}", "redirect.html", lang=lang,
                        destination=f"/{lang}/#{anchor}")
-    write_page(folder, "", "redirect.html", lang="zh", destination="/zh/")
+    write_page(folder, "", "redirect.html", lang="en", destination="/en/")
     copyfile(ROOT / "style.css", folder / "style.css")
     copytree(ROOT / "fonts", folder / "fonts")
     copyfile(ROOT / "favicon.svg", folder / "favicon.svg")
