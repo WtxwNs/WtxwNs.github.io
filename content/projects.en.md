@@ -1,0 +1,3 @@
+- [RepoCheck](https://github.com/WtxwNs/RepoCheck) A tool for analyzing and checking open-source repositories, especially when you are unsure whether they are truly open source.
+- [hands-on-modern-rl](https://github.com/walkinglabs/hands-on-modern-rl) An open-source, hands-on curriculum bridging the gap from basic RL concepts to LLM alignment, RLVR, and advanced Agentic systems.
+- [Clingframe](https://github.com/WtxwNs/Clingframe) Editable surface templates from real video. Prepare once on a GPU, remix and export in your browser.

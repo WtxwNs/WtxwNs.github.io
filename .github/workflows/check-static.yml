@@ -10,5 +10,9 @@ jobs:
       - uses: actions/checkout@v4
         with:
           persist-credentials: false
-      - name: Test theme controls
-        run: node --test tests/theme.test.cjs
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install -r requirements.txt
+      - run: python build.py
+      - run: python -m unittest discover -s tests

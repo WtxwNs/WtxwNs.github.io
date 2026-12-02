@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="{{ lang }}">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{% block title %}{{ '王童曦 · Tongxi Wang' if lang == 'zh' else 'Tongxi Wang' }}{% endblock %}</title>
+  <link rel="stylesheet" href="/style.css">
+  <link rel="icon" href="/favicon.svg">
+  <link rel="alternate" type="application/rss+xml" href="/rss.xml">
+</head>
+<body>
+  <header class="masthead"><nav aria-label="{{ '导航' if lang == 'zh' else 'Navigation' }}">
+    <a class="brand" href="/{{ lang }}/">Tongxi Wang <span lang="zh">王童曦</span></a>
+    <div class="menu">
+    <a href="/{{ lang }}/#papers">{{ '论文' if lang == 'zh' else 'Publications' }}</a>
+    <a href="/{{ lang }}/#projects">{{ '项目' if lang == 'zh' else 'Projects' }}</a>
+    {% if show_home_writing %}<a href="/{{ lang }}/#writing">{{ '文章' if lang == 'zh' else 'Writing' }}</a>{% endif %}
+    <a class="language" href="{{ '/en/' if lang == 'zh' else '/zh/' }}">{{ 'English' if lang == 'zh' else '中文' }}</a>
+    </div>
+  </nav></header>
+  <div class="layout">{% block sidebar %}{% endblock %}<main>{% block main %}{% endblock %}</main></div>
+</body>
+</html>

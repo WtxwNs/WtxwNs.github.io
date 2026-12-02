@@ -1,0 +1,3 @@
+- [tongxi_wang@seu.edu.cn](mailto:tongxi_wang@seu.edu.cn)
+- [Google Scholar](https://scholar.google.com/citations?user=IJX5_8EAAAAJ)
+- [GitHub](https://github.com/WtxwNs)

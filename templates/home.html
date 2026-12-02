@@ -1,0 +1,24 @@
+{% extends "base.html" %}
+{% block sidebar %}
+<aside id="contact" aria-label="{{ profile.name }}">
+  <img class="portrait" src="/portrait.jpg" width="144" height="144" alt="">
+  <div class="identity">
+    <strong>{{ profile.name }}</strong>
+    <p>{{ profile.role }}</p>
+    <p>{{ profile.location }}</p>
+  </div>
+  {{ contacts|safe }}
+</aside>
+{% endblock %}
+{% block main %}
+<section id="profile">{{ intro|safe }}</section>
+<section id="papers"><h2>{{ '论文' if lang == 'zh' else 'Publications' }}</h2>{{ papers|safe }}</section>
+<section id="projects"><h2>{{ '项目' if lang == 'zh' else 'Projects' }}</h2>{{ projects|safe }}</section>
+<section id="background">{{ background|safe }}</section>
+{% if show_home_writing %}
+<section id="writing">
+  <h2>{{ '文章' if lang == 'zh' else 'Writing' }}</h2>
+  {% include "writing-list.html" %}
+</section>
+{% endif %}
+{% endblock %}

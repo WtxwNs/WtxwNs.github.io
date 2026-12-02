@@ -1,0 +1,3 @@
+- [RepoCheck](https://github.com/WtxwNs/RepoCheck) 分析和检查开源仓库，帮助判断项目是否真正开放了源代码。
+- [hands-on-modern-rl](https://github.com/walkinglabs/hands-on-modern-rl) 是一门开源强化学习实践课程，从基本概念讲到大语言模型对齐、基于可验证奖励的强化学习（RLVR）和高级智能体系统。
+- [Clingframe](https://github.com/WtxwNs/Clingframe) 将实拍视频中的物体表面制成可编辑模板。在 GPU 上预处理一次，就可以在浏览器中替换表面内容并导出视频。
