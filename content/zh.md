@@ -13,4 +13,4 @@ location: 中国南京
 - 2026.09 我被清华大学工业工程系录取为博士研究生
 - 2026.05 论文 [Tracking Drift](https://arxiv.org/abs/2601.19624) 被 **ICML 2026** 接收。
 - 2026.04 论文 [FBS](https://arxiv.org/abs/2601.21708) 被 **ACL 2026** 作为 Findings 接收。
-- 2026.12 论文 [Via Score to Performance](https://arxiv.org/abs/2508.01394) 被 **ICASSP 2026** 接收。
+- 2025.12 论文 [Via Score to Performance](https://arxiv.org/abs/2508.01394) 被 **ICASSP 2026** 接收。
