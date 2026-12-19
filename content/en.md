@@ -9,7 +9,8 @@ I am a fourth-year undergraduate at the School of Future Technology, Southeast U
 
 ## News
 
-- Sep 2025 · I was admitted to the PhD program in the Department of Industrial Engineering at Tsinghua University.
-- May 2025 · [Tracking Drift](https://arxiv.org/abs/2601.19624) was accepted at **ICML 2026**.
-- Apr 2025 · [FBS](https://arxiv.org/abs/2601.21708) was accepted for publication in **Findings of ACL 2026**.
-- Dec 2024 · [Via Score to Performance](https://arxiv.org/abs/2508.01394) was accepted at **ICASSP 2026**.
+- Dec 2026 · [Sharp Norm Conditions for Logit Fixed Points](https://arxiv.org/abs/2605.15651) was accepted at **ICLR 2027**.
+- Sep 2026 · I was admitted to the PhD program in the Department of Industrial Engineering at Tsinghua University.
+- May 2026 · [Tracking Drift](https://arxiv.org/abs/2601.19624) was accepted at **ICML 2026**.
+- Apr 2026 · [FBS](https://arxiv.org/abs/2601.21708) was accepted for publication in **ACL 2026** as Findings.
+- Dec 2025 · [Via Score to Performance](https://arxiv.org/abs/2508.01394) was accepted at **ICASSP 2026**.
